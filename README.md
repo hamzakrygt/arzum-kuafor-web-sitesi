@@ -26,7 +26,7 @@ HTML, CSS, JavaScript · Cloudflare Workers (barındırma, DNS, SSL)
 
 ## Ekip
 
-- **Tasarım ve arayüz:** Turabi Pervan
+- **Tasarım ve arayüz:** [Turabi Pervan](https://github.com/pervanturabi08-hub)
 - **Yayın ve altyapı:** Hamza Karayiğit
 
 Bu depo projenin tanıtımıdır, kaynak kod özel bir depoda tutuluyor. Görseller izinsiz kullanılamaz.
